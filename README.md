@@ -12,3 +12,12 @@ Contact: prettyeditco@gmail.com
 - Marketing: https://namitarana1.github.io/toontrail-support/paperplanestogo/
 - Support: https://namitarana1.github.io/toontrail-support/paperplanestogo/support.html
 - Privacy: https://namitarana1.github.io/toontrail-support/paperplanestogo/privacy.html
+
+## One More Run
+
+- Marketing: https://namitarana1.github.io/toontrail-support/one-more-run/
+- Support: https://namitarana1.github.io/toontrail-support/one-more-run/support.html
+- Privacy: https://namitarana1.github.io/toontrail-support/one-more-run/privacy.html
+- Privacy choices: https://namitarana1.github.io/toontrail-support/one-more-run/privacy.html#your-choices
+
+Contact: prettyeditco@gmail.com
