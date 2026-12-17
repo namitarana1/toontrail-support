@@ -132,7 +132,13 @@ details p:last-child { margin-bottom: 22px }
 .closing h2 { margin-top: 0; font-size: 21px; margin-bottom: 6px }
 .closing p { margin-bottom: 8px }
 footer { gap: 12px 20px; padding: 28px 0 36px; font-size: 15px; color: var(--muted); flex-wrap: wrap }
-footer div { gap: 21px }
+footer div { gap: 8px 21px; flex-wrap: wrap }
+.policy { overflow-wrap: anywhere }
+.policy .date { color: var(--muted); font-size: 15px }
+.policy section { scroll-margin-top: 20px }
+.policy section p { color: #334b62; line-height: 1.65; margin-top: 12px }
+.policy .lead { max-width: 62ch }
+.policy .choices { display: inline-block; margin-top: 16px; font-weight: 700 }
 footer a { font-weight: 650 }
 @media (max-width: 950px) {
   .intro { width: 53% }
@@ -175,6 +181,13 @@ footer a { font-weight: 650 }
   details p { font-size: 16px }
   .closing { padding: 17px }
   .contact, .closing { overflow-wrap: anywhere }
+}
+@media (max-width: 412px) {
+  nav { gap: 4px; padding-bottom: 12px }
+  .links { flex: 1 1 100%; justify-content: space-between }
+  .links a:first-child { display: block }
+  footer div { gap: 6px 16px }
+  .policy section p { font-size: 16px }
 }
 @media (max-width: 364px) {
   .brand { font-size: 19px }

@@ -26,6 +26,7 @@ Contact: prettyeditco@gmail.com
 
 - Marketing: https://namitarana1.github.io/toontrail-support/spinarena/
 - Support: https://namitarana1.github.io/toontrail-support/spinarena/support.html
+- Privacy: https://namitarana1.github.io/toontrail-support/spinarena/privacy.html
 
 The arena gallery uses the game’s artwork and 15-second simulator previews.
 Video links open directly when JavaScript is unavailable.
