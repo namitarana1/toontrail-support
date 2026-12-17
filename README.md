@@ -21,3 +21,13 @@ Contact: prettyeditco@gmail.com
 - Privacy choices: https://namitarana1.github.io/toontrail-support/one-more-run/privacy.html#your-choices
 
 Contact: prettyeditco@gmail.com
+
+## Spin Arena
+
+- Marketing: https://namitarana1.github.io/toontrail-support/spinarena/
+- Support: https://namitarana1.github.io/toontrail-support/spinarena/support.html
+
+The arena gallery uses the game’s artwork and 15-second simulator previews.
+Video links open directly when JavaScript is unavailable.
+
+Contact: prettyeditco@gmail.com
