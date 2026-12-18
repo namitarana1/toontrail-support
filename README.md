@@ -32,3 +32,10 @@ The arena gallery uses the game’s artwork and 15-second simulator previews.
 Video links open directly when JavaScript is unavailable.
 
 Contact: prettyeditco@gmail.com
+
+## Hockey For All
+
+- [Marketing and gameplay previews](https://namitarana1.github.io/toontrail-support/hockeyforall/)
+- [Player support](https://namitarana1.github.io/toontrail-support/hockeyforall/support.html)
+- [Privacy policy](https://namitarana1.github.io/toontrail-support/hockeyforall/privacy.html)
+- [Privacy choices](https://namitarana1.github.io/toontrail-support/hockeyforall/privacy.html#your-choices)
